@@ -1,6 +1,6 @@
 {
-  "mode.name": "Fixed TDM (Командный бой)",
-  "mode.description": "Противостояние двух команд. Что-то починено",
+  "mode.name": "Old TDM (Командный бой)",
+  "mode.description": "Противостояние двух команд, но как было с 1.703 по 1.729",
 
   "maplist.allmaps": "Все карты",
   "maplist.interesting": "Интересные карты",
