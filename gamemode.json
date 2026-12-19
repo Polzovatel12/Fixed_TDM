@@ -1,7 +1,7 @@
 {
   "Name": "mode.name",
   "Description": "mode.description",
-  "DefaultLang": "en",
+  "DefaultLang": "ru",
   "StartClientVersion": 703,
   "MapFilter": {
     "IsBlank": false,
