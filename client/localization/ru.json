@@ -22,11 +22,11 @@
   "Hint/MockHintForLoosers": "Поражение! Победившие карают нас!",
 
   "Statistics/Kills": "Убийства",
-  "Statistics/KillsShort": "K",
+  "Statistics/KillsShort": "К",
   "Statistics/Deaths": "Смерти",
   "Statistics/DeathsShort": "D",
   "Statistics/Spawns": "Спавны",
   "Statistics/SpawnsShort": "S",
   "Statistics/Scores": "Очки",
-  "Statistics/ScoresShort": "P"
+  "Statistics/ScoresShort": "Р"
 }
