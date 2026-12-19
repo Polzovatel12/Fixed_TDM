@@ -43,7 +43,7 @@ const MockModeStateValue = "MockMode";
 const EndOfMatchStateValue = "EndOfMatch";
 
 const immortalityTimerName = "immortality"; // имя таймера, используемого в контексте игрока, для его бессмертия
-const KILLS_PROP_NAME = "Statistics/Kills";
+const KILLS_PROP_NAME = "Kills";
 const SCORES_PROP_NAME = "Scores";
 
 // получаем объекты, с которыми работает режим
