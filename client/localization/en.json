@@ -1,6 +1,6 @@
 {
-  "mode.name": "Fixed TDM (Team Deathmatch)",
-  "mode.description": "Confrontation of two teams. Something fixed",
+  "mode.name": "Old TDM (Team Deathmatch)",
+  "mode.description": "Confrontation of two teams, but from 1.703 to 1.729.",
 
   "maplist.allmaps": "All Maps",
   "maplist.interesting": "Interesting maps",
