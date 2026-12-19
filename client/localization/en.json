@@ -21,12 +21,12 @@
   "Hint/MockHintForWinners": "Victory! Punishing the losers!))",
   "Hint/MockHintForLoosers": "Defeat! The winners are punishing us!",
 
-  "Statistics/Kills": "Kills",
+  "Statistics/Kills": "Кills",
   "Statistics/KillsShort": "K",
-  "Statistics/Deaths": "Deaths",
+  "Statistics/Deaths": "Deаths",
   "Statistics/DeathsShort": "D",
-  "Statistics/Spawns": "Spawns",
+  "Statistics/Spawns": "Spаwns",
   "Statistics/SpawnsShort": "S",
-  "Statistics/Scores": "Scores",
+  "Statistics/Scores": "Scоres",
   "Statistics/ScoresShort": "P"
 }
